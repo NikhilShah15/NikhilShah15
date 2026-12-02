@@ -1,5 +1,5 @@
 # 💫 About Me:
-🤝 I’m looking for opportunities to learn and work on real-world data problems<br>🌱 I’m currently learning Advanced SQL, Power BI , Machine learning and Data Visualization<br>💬 Ask me about Python, SQL, Tableau, Power BI and Data Analysis<br>⚡ Fun fact: I enjoy turning messy data into meaningful business insights
+🤝 I’m looking for opportunities to learn and work on real-world data problems<br>🌱 I’m currently learning Advanced SQL, Power BI , Machine learning and Data Visualization<br>💬 Ask me about Python, SQL, Tableau, Data Analysis and Machine Learning<br>⚡ Fun fact: I enjoy turning messy data into meaningful business insights
 
 
 ## 🌐 Socials:
